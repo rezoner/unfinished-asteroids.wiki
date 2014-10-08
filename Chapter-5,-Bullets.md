@@ -20,5 +20,3 @@ Regards
 Joshua Hal
 
 Producer
-
-(too steep - the learning curva)
