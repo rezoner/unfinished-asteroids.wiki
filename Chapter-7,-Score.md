@@ -10,7 +10,7 @@ Player should be rewarded with +1 score for crushing an asteroid - and the score
 
 ```javascript
 app.layer
-  .font("32px Arial");
-  .textAlign("left");
+  .font("32px Arial")
+  .textAlign("left")
   .fillText(text, x, y);
 ```
