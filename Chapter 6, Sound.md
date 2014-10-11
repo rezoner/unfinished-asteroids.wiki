@@ -4,9 +4,9 @@ We have initial pack of sounds to add - [download](http://rezoner.net/permanent/
 
 ```
 play these sounds:
-shoot | when player shoots
-asteroid-hit | when asteroid gets hit
-asteroid-crush | when asteroid is destroyed
+shoot // when player shoots
+asteroid-hit // when asteroid gets hit
+asteroid-crush // when asteroid is destroyed
 ```
 We will also provide you with music as soon as we get some :)
 
