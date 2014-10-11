@@ -1,6 +1,6 @@
 Hi,
 
-We have initial pack of sounds to add - download - they come in mp3 and ogg format - you need both because some browsers do not play the first or latter.
+We have initial pack of sounds to add - [download](http://rezoner.net/permanent/unfinished-asteroids/sounds-01.zip) - they come in mp3 and ogg format - you need both because some browsers do not play the first or latter.
 
 shoot | when player shoots
 asteroid-hit | when asteroid gets hit
@@ -9,11 +9,13 @@ asteroid-crush | when asteroid is destroyed
 We will also provide you with music as soon as we get some :)
 
 :email:
-> Put sounds in `sounds/` directory - load them in `App.js`
-I believe that you will be able to find the right places where you should call app.playSound
+> Put the sounds in `sounds/` directory - load them in `App.js`
+I believe that you will be able to find the right places where you should call app.playSound()
 You can find more details about how we load and play sounds in [documentation](http://canvasquery.com/playground-assets)
 
-Regards
+Looking forward to hear something coming out of my speakers! :)
+
+Cheers
 
 \-\-
 
