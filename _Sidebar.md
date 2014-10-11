@@ -4,4 +4,7 @@
 3. [Chapter 3 - Movement error](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-3,-Movement-error)
 4. [Chapter 4 - Mike](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-4,-Mike)
 5. [Chapter 5 - Bullets](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-5,-Bullets)
-5. [Chapter 6](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-6)
+6. [Chapter 6 - Sound](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-6,-Sound)
+7. [Chapter 7 - Score](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-7,-Score)
+8. [Chapter 8 - Coins](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-8,-Coins)
+
