@@ -4,7 +4,7 @@ With sounds it feels a lot more like a game :)
 
 Anyway - the player is getting no reward for his deeds so we want you to introduce score.
 
-:ballot_box_with_check: Player should be rewarded with +1 score for crushing an asteroid 
+:ballot_box_with_check: Player should get +1 score for crushing an asteroid 
 
 :ballot_box_with_check: Display `score: 32` in upper-right corner
 
