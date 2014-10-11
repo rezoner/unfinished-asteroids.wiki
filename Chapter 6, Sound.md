@@ -15,6 +15,7 @@ You can find more details about how we load and play sounds in [documentation](h
 
 Looking forward to hear something coming out of my speakers! :)
 
+Also visit [our subreddit](http://reddit.com/r/unfinishedasteroids) where you can discuss or get help with the project 
 Cheers
 
 \-\-
