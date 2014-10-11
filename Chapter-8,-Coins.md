@@ -2,7 +2,7 @@ Hello there,
 
 Our client claims that the player should get more reward for his "outstanding" performance :)
 
-We've decided to introduce collectible coins - that should spawn when the asteroid is destroyed
+We've decided to introduce collectible coins - that should spawn when the asteroid is destroyed. Coin should give player +5 score
 
 First let's get the coins working and then we will move to animating them.
 
