@@ -15,3 +15,5 @@ app.layer
   .textAlign("left")
   .fillText(text, x, y);
 ```
+
+> If you will be looking for some help online - anything you can find regarding HTML5 Canvas applies to the `layer` - there is just a slight difference in setting properties - [you can read about it here](http://canvasquery.com/basics)
