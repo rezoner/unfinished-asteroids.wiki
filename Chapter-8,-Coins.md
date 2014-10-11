@@ -18,3 +18,9 @@ We've decided to introduce collectible coins - that should spawn when the astero
 I do realize that the tasks are getting more complex so don't hesitate to [ask for help](http://www.reddit.com/r/unfinishedasteroids) - and helping the rest of our employees is more than appreciated.
 
 Cheers!
+
+\-\-
+
+Joshua Hal
+
+Producer
