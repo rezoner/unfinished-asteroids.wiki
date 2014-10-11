@@ -1,6 +1,6 @@
 Hello,
 
-With sounds it feels lot more like a game :)
+With sounds it feels a lot more like a game :)
 
 Anyway - the player is getting no reward for his deeds so we want you to introduce score.
 Player should be rewarded with +1 score for crushing an asteroid - and the score should be displayed in upper-right corner in form of `score: 32`
