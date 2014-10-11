@@ -2,10 +2,11 @@ Hi,
 
 We have initial pack of sounds to add - [download](http://rezoner.net/permanent/unfinished-asteroids/sounds-01.zip) - they come in mp3 and ogg format - you need both because some browsers do not play the first or latter.
 
+```
 shoot | when player shoots
 asteroid-hit | when asteroid gets hit
 asteroid-crush | when asteroid is destroyed
-
+```
 We will also provide you with music as soon as we get some :)
 
 :email:
