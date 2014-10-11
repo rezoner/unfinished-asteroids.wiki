@@ -7,6 +7,8 @@ Anyway - the player is getting no reward for his deeds so we want you to introdu
 :ballot_box_with_check: Player should be rewarded with +1 score for crushing an asteroid 
 
 :ballot_box_with_check: Display `score: 32` in upper-right corner
+
+Some help from Mike:
  
 :email: 
 > The score display should get implemented in `Hud.js` - below I list you some methods convenient for displaying text:
