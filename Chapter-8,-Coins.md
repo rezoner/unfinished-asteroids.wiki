@@ -5,7 +5,7 @@ Our client claims that the player should get more reward for his "outstanding" p
 We've decided to introduce collectible coins - that should spawn when the asteroid is destroyed. Coin should give player +5 score
 
 :email: 
-> I have prepared a [Coin Entity template](http://pastebin.com/raw.php?i=5Cca8yNc) for you. Put it in `script/Entities/Coin.js` and include it in `index.html`
+> I have prepared a [Coin Entity template](http://pastebin.com/raw.php?i=NnMF9hbV) for you. Put it in `script/Entities/Coin.js` and include it in `index.html`
 
 > The entity is well setup for handling collisions with player.
 
