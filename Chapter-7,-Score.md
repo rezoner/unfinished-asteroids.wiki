@@ -23,6 +23,8 @@ app.layer
 
 > As for online tutorials - anything regarding HTML5 Canvas applies to the `layer` with a [slight difference](http://canvasquery.com/basics) on setting properties.
 
+> ps: if you wonder whether you should keep separate scores for both players - it doesn't matter at this point - just find a method convenient for you
+
 \-\-
 
 Joshua Hal
