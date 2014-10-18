@@ -7,4 +7,5 @@
 6. [Chapter 6 - Sound](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-6,-Sound)
 7. [Chapter 7 - Score](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-7,-Score)
 8. [Chapter 8 - Coins](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-8,-Coins)
+9. [Chapter 9 - Animation](https://github.com/rezoner/unfinished-asteroids/wiki/Chapter-9,-Animation)
 
