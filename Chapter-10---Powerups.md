@@ -1,4 +1,4 @@
-Whoa, these coins feel great :)
+Whoa, these coins feels great :)
 
 Here are the next steps for you to take;
 
