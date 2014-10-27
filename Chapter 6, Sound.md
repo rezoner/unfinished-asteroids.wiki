@@ -12,7 +12,7 @@ We will also provide you with music as soon as we get some :)
 
 :email:
 > Put the sounds in `android/assets/` directory - load them in `AsteroidAssetManager.java`
-I believe that you will be able to find the right places where you should call `sounds.play(1.0f)`
+I believe that you will be able to find the right places where you should call `sound.play(1.0f)`
 You can find more details about how to load and play sounds in the [documentation of libGDX](https://github.com/libgdx/libgdx/wiki/Sound-effects)
 
 Looking forward to hear something coming out of my speakers! :)
